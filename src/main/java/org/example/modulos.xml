@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Modulos curso="2º DAM">
+    <Modulo codigo="AD">
+        <nombre>Acceso a Datos</nombre>
+        <tema>Manejo de ficheros</tema>
+    </Modulo>
+</Modulos>

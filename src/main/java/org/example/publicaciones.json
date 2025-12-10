@@ -1,0 +1,5 @@
+[
+    { "id": 1, "autor": "JuanPerez", "contenido": "¡Hoy es un gran día!", "fecha": "2023-10-05", "likes": 42 },
+    { "id": 2, "autor": "MariaGonzalez", "contenido": "Acabo de publicar mi nuevo proyecto.", "fecha": "2023-10-06", "likes": 28 },
+    { "id": 3, "autor": "CarlosSanchez", "contenido": "Viajando por Europa.", "fecha": "2023-10-07", "likes": 35 }
+  ]

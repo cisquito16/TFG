@@ -1,0 +1,17 @@
+<tienda_musica>
+    <disco>
+        <titulo>The Dark Side of the Moon</titulo>
+        <artista>Pink Floyd</artista>
+        <genero>Rock progresivo</genero>
+    </disco>
+    <disco>
+        <titulo>Thriller</titulo>
+        <artista>Michael Jackson</artista>
+        <genero>Pop</genero>
+    </disco>
+    <disco>
+        <titulo>Back in Black</titulo>
+        <artista>AC/DC</artista>
+        <genero>Hard rock</genero>
+    </disco>
+</tienda_musica>
